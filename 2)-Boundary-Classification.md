@@ -1,5 +1,5 @@
 ### Description:
-Boundary classification predicts boundary probabilities for lines obtained through image segmentation. 
+Boundary classification refers to training a machine learning algorithm to predict boundary probabilities for lines obtained through image segmentation. Training data is required to train the classifier, which line represents a desired outline before it can predict boundary probabilities for unseen lines.
 
 ### Input:
 * image segmentation **lines** without attributes `.shp`
