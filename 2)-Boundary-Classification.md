@@ -3,6 +3,8 @@ Boundary classification refers to training a machine learning algorithm to predi
 
 ### Input:
 * image segmentation **lines** without attributes `.shp`
+* RGB orthoimage **raster** `.tif`
+* DSM orthoimage **raster** `.tif` (optional)
 
 ### Output:
 * image segmentation **lines** with boundary likelihood as attribute per line `.shp` 
