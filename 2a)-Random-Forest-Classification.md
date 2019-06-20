@@ -1,1 +1,97 @@
-xxx
+### Description:
+For Random Forest classification,  a set of features is calculated per line capturing its geometry (i.e., length, number of vertices, azimuth, sinuosity) and its spatial context (i.e., gradients of RGB and DSM underlying the line). Table 1 shows all features being calculated, of which the first two are not used for the classification. These features together with the labels are used to train a Random Forest (RF) classifier. The label refers to a line being a 'boundary' or 'not boundary'. This label needs to manually assigned or can be derived from reference data. The trained classifier predicts boundary likelihoods for unseen testing data for which the same features have been calculated (Figure 1). The classification is based on the open-source [Scikit-learn RF implementation](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html).
+
+<img src="https://user-images.githubusercontent.com/28596024/59846890-534a4d80-9361-11e9-8102-cb30fd12c06c.PNG"   title="Features calculated per line used by the Random Forest (RF) classifier for boundary classification." width="700">
+
+_Table 1: Features calculated per line used by the Random Forest (RF) classifier for boundary classification._
+
+<img src="https://user-images.githubusercontent.com/28596024/59845182-0bc1c280-935d-11e9-9b29-39a06f714cd4.png"   title="Boundary line classification based on Random Forest (RF) to derive boundary likelihoods for MCG lines." width="700">
+
+_Figure 1: Boundary line classification based on Random Forest (RF) to derive boundary likelihoods for MCG lines._
+
+### Input:
+* image segmentation **lines** without attributes `.shp`
+* RGB orthoimage **raster** `.tif`
+* DSM orthoimage **raster** `.tif` (optional)
+
+### Output:
+* image segmentation **lines** with boundary likelihood as attribute `.shp` 
+
+### Steps:
+* **Calculate attributes**
+* **Label lines**
+* **Create and train classifier**
+* **Predict boundary likelihoods**
+
+See below for details on each step.
+***
+***
+
+
+## Calculate attributes
+### Description:
+Attributes/features used to train the classifier are derived for each line.
+### Input:
+* image segmentation **lines** without attributes `.shp`
+* RGB orthoimage **raster** `.tif`
+* DSM orthoimage **raster** `.tif` (optional)
+
+### Output:
+* image segmentation **lines** with attributes `.shp` 
+
+### Steps:
+* Download all folders from [GitHub](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/2_boundary_classification/Random%20Forest%20Classification)
+* Save your input data to `\share\input`
+* Set the following parameters in `config\config.json` according to your input data file names :
+    * `"SegmentShapeFile"`: name of your image segmentation **lines** without attributes `.shp`
+    * `"RGB_RasterFile"`: name of your RGB orthoimage **raster** `.tif`
+    * `"DSM_RasterFile"`: name of your DSM orthoimage **raster** `.tif` (optional)
+* open _Command Prompt_
+    * Select the Windows start button > type `cmd`
+* change the command promt's working directory to `\scripts`
+    * copy the path to the `\scripts` folder
+    * `cd path_to_folder\scripts`
+* start `main.py` with python 3
+    * `python main.py`
+* start `test` modus
+    * `--test`
+
+        <img src="https://user-images.githubusercontent.com/28596024/59850551-ce643180-936a-11e9-9613-84a95477ab7b.png"   title="Classification console" width="700">
+
+* calculate attributes
+    * `-a`
+
+If you now open the input shapefile you saved to `\share\input` in a GIS and check out the attribute table, each line should have the values for all attributes shown in Table 1.
+
+***
+## Label lines
+### Description:
+
+### Input:
+
+### Output:
+
+### Steps:
+
+***
+## Create and train classifier
+### Description:
+
+### Input:
+
+### Output:
+
+### Steps:
+
+***
+## Predict boundary likelihoods
+### Description:
+
+### Input:
+
+### Output:
+
+### Steps:
+
+***
+### References:
