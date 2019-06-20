@@ -10,4 +10,5 @@
       <a href="https://github.com/SCrommelinck/Delineation-Tool/wiki/3)-Interactive-Delineation"><li>Interactive Delineation</li></a>
 </ul>
    <a href="https://github.com/SCrommelinck/Delineation-Tool/wiki/References">References</a>
+   <a href="https://github.com/SCrommelinck/Delineation-Tool/wiki/Abbreviations">Abbreviations</a>
 </ul>
