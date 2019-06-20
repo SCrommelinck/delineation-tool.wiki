@@ -1,7 +1,7 @@
 <ul>
-  <li>Top level page
+  <li>[Home](https://github.com/SCrommelinck/Delineation-Tool/wiki)
     <ul>
-      <li>Sub-page</li>
+      <li>[1) Image Segmentation](https://github.com/SCrommelinck/Delineation-Tool/wiki/1)-Image-Segmentation)</li>
       <li>Sub-page two</li>
     </ul>
   </li>
