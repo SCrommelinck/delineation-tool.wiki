@@ -46,7 +46,7 @@ Features used to train the classifier are derived for each line and stored as at
 
 * Save your input data to `\share\input`
 
-        <img src="https://user-images.githubusercontent.com/28596024/60015066-d978d380-9682-11e9-97a4-0610f30619fc.png"   title="Saved input data" width="700">
+        <img src="https://user-images.githubusercontent.com/28596024/60016263-fe227a80-9685-11e9-9f5a-f7a02b0841ac.png"   title="Saved input data" width="700">
 
 * Set the following parameters in `config\config.json` according to your input data file names :
     * `"SegmentShapeFile"`: name of your image segmentation **lines** without attributes `.shp`
