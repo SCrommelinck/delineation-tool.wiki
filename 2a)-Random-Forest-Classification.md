@@ -134,10 +134,11 @@ This requires cadastral reference data. An additional attribute is calculated th
 
 
 * Convert the cadastral reference data to a raster format. The raster should have the value 1 at locations of the cadastral reference buffer.
-
+<br>
         <img src="https://user-images.githubusercontent.com/28596024/60020654-b8b77a80-9690-11e9-859c-8c6b493f8d8f.png" width="700">
-
+<br>
         <img src="https://user-images.githubusercontent.com/28596024/60021374-316b0680-9692-11e9-9098-af58160a6b4e.png" width="700">
+<br>
 
 * Save the raster to to `\share\input`
         <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="200">
