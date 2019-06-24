@@ -2,15 +2,16 @@
 For Random Forest classification,  a set of features is calculated per line capturing its geometry (i.e., length, number of vertices, azimuth, sinuosity) and its spatial context (i.e., gradients of RGB and DSM underlying the line). Table 1 shows all features being calculated, of which the first two are not used for the classification. These features together with the labels are used to train a Random Forest (RF) classifier. The label refers to a line being a 'boundary' or 'not boundary'. This label needs to manually assigned or can be derived from reference data. The trained classifier predicts boundary likelihoods for unseen testing data for which the same features have been calculated (Figure 1). The classification is based on the open-source [Scikit-learn RF implementation](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html).
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/28596024/59846890-534a4d80-9361-11e9-8102-cb30fd12c06c.PNG" title="Features calculated per line used by the Random Forest (RF) classifier for boundary classification." width="500">
+  <img src="https://user-images.githubusercontent.com/28596024/59846890-534a4d80-9361-11e9-8102-cb30fd12c06c.PNG" title="Features calculated per line used by the Random Forest (RF) classifier for boundary classification." width="600">
 
 _Table 1: Features calculated per line used by the Random Forest (RF) classifier for boundary classification._
 </p>
 
 
 
-
-<img src="https://user-images.githubusercontent.com/28596024/59845182-0bc1c280-935d-11e9-9b29-39a06f714cd4.png"   title="Boundary line classification based on Random Forest (RF) to derive boundary likelihoods for MCG lines." width="700">
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28596024/59845182-0bc1c280-935d-11e9-9b29-39a06f714cd4.png"   title="Boundary line classification based on Random Forest (RF) to derive boundary likelihoods for MCG lines." width="500">
+</p>
 
 _Figure 1: Boundary line classification based on Random Forest (RF) to derive boundary likelihoods for MCG lines._
 
