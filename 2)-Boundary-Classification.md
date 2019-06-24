@@ -10,4 +10,4 @@ Boundary classification refers to training a machine learning algorithm to predi
 * image segmentation **lines** with boundary likelihood as attribute per line `.shp` 
 
 ### Steps:
-The prediction can be realized through [Random Forest](https://github.com/SCrommelinck/Delineation-Tool/wiki/2a) and [Convolutional Neural Network](https://github.com/SCrommelinck/Delineation-Tool/wiki/2b) classification.
+The prediction can be realized through [Random Forest](https://github.com/SCrommelinck/Delineation-Tool/wiki/2a)-Random-Forest-Classification) and [Convolutional Neural Network](https://github.com/SCrommelinck/Delineation-Tool/wiki/2b)-Convolutional-Neural-Network-Classification) classification.
