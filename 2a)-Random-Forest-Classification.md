@@ -36,7 +36,9 @@ Assign a value of zero (0) or one (1) for each line as _boundary_ attribute.
 * _boundary_= 1 : line is useful for boundary delineation
 * _boundary_ = 0: lines is not useful for boundary delineation
 
-The _boundary_ value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
+The _boundary_ value can be assigned either 
+* **manually** by selecting lines and setting their value accordingly or 
+* **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines
 
 ### Input:
 * image segmentation **lines** without _boundary_ attribute `.shp`
@@ -47,7 +49,6 @@ The _boundary_ value can be assigned either **manually** by selecting lines and 
 ### Steps:
 **Manually:**
 * Create the attribute boundary for your input lines. Open attribute table -> New Field
-<br>
         <img src="https://user-images.githubusercontent.com/28596024/60023092-63ca3300-9695-11e9-8cf6-3c76821a3645.png"   title="Add boundary attribute" width="200">
 
 * Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
