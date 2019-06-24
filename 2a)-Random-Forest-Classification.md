@@ -46,9 +46,7 @@ Features used to train the classifier are derived for each line and stored as at
 * Download all folders from [GitHub](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/2_boundary_classification/Random%20Forest%20Classification)
 
 
-<p align="center">
         <img src='https://user-images.githubusercontent.com/28596024/60014975-8dc62a00-9682-11e9-9fc4-e22f6e03050c.png'  title="Copied folders" width="500"/>
-</p>
 
 * Save your input data to `\share\input`
 
