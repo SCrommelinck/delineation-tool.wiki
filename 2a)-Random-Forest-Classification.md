@@ -44,9 +44,12 @@ Features used to train the classifier are derived for each line and stored as at
 
         ![](https://user-images.githubusercontent.com/28596024/60016263-fe227a80-9685-11e9-9f5a-f7a02b0841ac.png| width=700)
 
+
         <img src='https://user-images.githubusercontent.com/28596024/60014975-8dc62a00-9682-11e9-9fc4-e22f6e03050c.png'  title="Copied folders" width="700">
 
+
          <img src="flower.jpg" width="82" height="86" title="White flower" alt="Flower">
+
 
 * Save your input data to `\share\input`
 
