@@ -51,6 +51,7 @@ The _boundary_ value can be assigned either
 * Create the _boundary_ attribute for your input lines. Open attribute table -> New Field
 
         <img src="https://user-images.githubusercontent.com/28596024/60023092-63ca3300-9695-11e9-8cf6-3c76821a3645.png"   title="Add boundary attribute" width="200">
+<br>
 
 * Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
 <p align="center">
@@ -58,32 +59,34 @@ The _boundary_ value can be assigned either
 </p>
 
 * Open attribute table, toggle editing mode and set _boundary_= 1 for all selected features
-
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" title="Set boundary value for selected features" width="500">
-<br>
+</p>
+
 **Semi-automatically:**
 This requires cadastral reference data. An additional attribute is calculated that captures the overlap between each line and the buffered cadastral reference.
 * Buffer the cadastral reference by a radius distance of e.g. 0.4m
-
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60020348-26af7200-9690-11e9-9960-229dd342bc9c.png" title="Buffer cadastral reference" width="500">
 
         <img src="https://user-images.githubusercontent.com/28596024/60021290-0a143980-9692-11e9-9052-832208b7edac.png" title="Buffer cadastral reference" width="500">
-
+</p>
 
 * Convert the cadastral reference data to a raster format. The raster should have the value 1 at locations of the cadastral reference buffer. Make sure that the resolution (pixel size) of your output raster is smaller than the buffer size you have chosen.
-
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60020654-b8b77a80-9690-11e9-859c-8c6b493f8d8f.png" title="Convert vector to raster" width="500">
 
         <img src="https://user-images.githubusercontent.com/28596024/60021374-316b0680-9692-11e9-9098-af58160a6b4e.png" title="Convert vector to raster" width="500">
-
+</p>
 
 * Save the raster to to `\share\input`
-
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="200">
-
+</p>
 * Set `"Ref_RasterFile"` in `config\config.json` to the name of your raster file
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60022561-5c565a00-9694-11e9-84e6-50de24afa9ac.png" width="500">
-
+</p>
 
 ***
 ***
