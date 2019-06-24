@@ -50,15 +50,15 @@ The _boundary_ value can be assigned either
 **Manually:**
 * Create the _boundary_ attribute for your input lines. Open attribute table -> New Field
         <img src="https://user-images.githubusercontent.com/28596024/60023092-63ca3300-9695-11e9-8cf6-3c76821a3645.png"   title="Add boundary attribute" width="200">
-
+<br>
 * Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
 
         <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
-
+<br>
 * Open attribute table, toggle editing mode and set _boundary_= 1 for all selected features
 
         <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" title="Set boundary value for selected features" width="500">
-
+<br>
 **Semi-automatically:**
 This requires cadastral reference data. An additional attribute is calculated that captures the overlap between each line and the buffered cadastral reference.
 * Buffer the cadastral reference by a radius distance of e.g. 0.4m
