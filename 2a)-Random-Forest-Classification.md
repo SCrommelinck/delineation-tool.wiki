@@ -96,19 +96,39 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
         <img src="https://user-images.githubusercontent.com/28596024/60017982-59566c00-968a-11e9-8af5-e02e46123821.png"   title="Calculated attributes" width="700">
 </p>
 
-
-
 ***
+***
+
 ## Label lines
 ### Description:
+Assign a value of zero (0) or one (1) for each line as boundary attribute. 
+* boundary = 1 : line is useful for boundary delineation
+* boundary = 0: lines is not useful for boundary delineation
+
+The boundary value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
 
 ### Input:
+* image segmentation **lines** without boundary attribute `.shp`
 
 ### Output:
+* image segmentation **lines** with boundary attribute `.shp`
 
 ### Steps:
+**Manually:**
+* Select lines to be labelled with boundary = 1 by clicking on features while pressing _Ctrl_
+
+        <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
+
+* Open attribute table, toggle editing mode and set boundary = 1 for all selected features
+
+        <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" width="700">
+
+**Semi-automatically:**
+
 
 ***
+***
+
 ## Create and train classifier
 ### Description:
 
@@ -119,6 +139,8 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
 ### Steps:
 
 ***
+***
+
 ## Predict boundary likelihoods
 ### Description:
 
@@ -129,4 +151,6 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
 ### Steps:
 
 ***
+***
+
 ### References:
