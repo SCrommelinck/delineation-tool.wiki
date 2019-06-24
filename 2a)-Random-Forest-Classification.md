@@ -22,15 +22,69 @@ _Figure 1: Boundary line classification based on Random Forest (RF) to derive bo
 * image segmentation **lines** with boundary likelihood as attribute `.shp` 
 
 ### Steps:
-* **Calculate attributes**
 * **Label lines**
+* **Calculate attributes**
 * **Create and train classifier**
 * **Predict boundary likelihoods**
 
 See below for details on each step.
 ***
 ***
+## Label lines
+### Description:
+Assign a value of zero (0) or one (1) for each line as _boundary_ attribute. 
+* _boundary_= 1 : line is useful for boundary delineation
+* _boundary_ = 0: lines is not useful for boundary delineation
 
+The _boundary_ value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
+
+### Input:
+* image segmentation **lines** without _boundary_ attribute `.shp`
+
+### Output:
+* image segmentation **lines** with _boundary_ attribute `.shp`
+
+### Steps:
+**Manually:**
+* Create the attribute boundary for your input lines. Open attribute table -> New Field
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60023092-63ca3300-9695-11e9-8cf6-3c76821a3645.png"   title="Add boundary attribute" width="200">
+
+* Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
+
+* Open attribute table, toggle editing mode and set _boundary_= 1 for all selected features
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" title="Set boundary value for selected features" width="500">
+
+**Semi-automatically:**
+This requires cadastral reference data. An additional attribute is calculated that captures the overlap between each line and the buffered cadastral reference.
+* Buffer the cadastral reference by a radius distance of e.g. 0.4m
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60020348-26af7200-9690-11e9-9960-229dd342bc9c.png" title="Buffer cadastral reference" width="500">
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60021290-0a143980-9692-11e9-9052-832208b7edac.png" title="Buffer cadastral reference" width="500">
+<br>
+
+* Convert the cadastral reference data to a raster format. The raster should have the value 1 at locations of the cadastral reference buffer. Make sure that the resolution (pixel size) of your output raster is smaller than the buffer size you have chosen.
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60020654-b8b77a80-9690-11e9-859c-8c6b493f8d8f.png" title="Convert vector to raster" width="500">
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60021374-316b0680-9692-11e9-9098-af58160a6b4e.png" title="Convert vector to raster" width="500">
+<br>
+
+* Save the raster to to `\share\input`
+<br>
+        <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="200">
+<br>
+
+* Set `"Ref_RasterFile"` in `config\config.json` to the name of your raster file
+        <img src="https://user-images.githubusercontent.com/28596024/60022561-5c565a00-9694-11e9-84e6-50de24afa9ac.png" width="500">
+
+
+***
+***
 ## Calculate attributes
 ### Description:
 Features used to train the classifier are derived for each line and stored as attributes.
@@ -61,7 +115,7 @@ Features used to train the classifier are derived for each line and stored as at
     * `"DSM_RasterFile"`: name of your DSM orthoimage **raster** `.tif` (optional)
 
 
-        <img src="https://user-images.githubusercontent.com/28596024/60016044-57d67500-9685-11e9-9db2-1b26e856ed88.png"   title="Adjusted config file" width="500">
+        <img src="https://user-images.githubusercontent.com/28596024/60023240-b60b5400-9695-11e9-8e08-b460289d7a6c.png"   title="Adjusted config file" width="500">
 
 
 * open _Command Prompt_
@@ -99,56 +153,7 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
 ***
 ***
 
-## Label lines
-### Description:
-Assign a value of zero (0) or one (1) for each line as _boundary_ attribute. 
-* _boundary_= 1 : line is useful for boundary delineation
-* _boundary_ = 0: lines is not useful for boundary delineation
 
-The _boundary_ value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
-
-### Input:
-* image segmentation **lines** without _boundary_ attribute `.shp`
-
-### Output:
-* image segmentation **lines** with _boundary_ attribute `.shp`
-
-### Steps:
-**Manually:**
-* Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
-
-        <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
-
-* Open attribute table, toggle editing mode and set _boundary_= 1 for all selected features
-
-        <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" width="700">
-
-**Semi-automatically:**
-This requires cadastral reference data. An additional attribute is calculated that captures the overlap between each line and the buffered cadastral reference.
-* Buffer the cadastral reference by a radius distance of e.g. 0.4m
-<p align="center">
-        <img src="https://user-images.githubusercontent.com/28596024/60020348-26af7200-9690-11e9-9960-229dd342bc9c.png" width="700">
-
-        <img src="https://user-images.githubusercontent.com/28596024/60021290-0a143980-9692-11e9-9052-832208b7edac.png" width="700">
-</p>
-
-
-* Convert the cadastral reference data to a raster format. The raster should have the value 1 at locations of the cadastral reference buffer.
-<br>
-        <img src="https://user-images.githubusercontent.com/28596024/60020654-b8b77a80-9690-11e9-859c-8c6b493f8d8f.png" width="700">
-<br>
-        <img src="https://user-images.githubusercontent.com/28596024/60021374-316b0680-9692-11e9-9098-af58160a6b4e.png" width="700">
-<br>
-
-* Save the raster to to `\share\input`
-        <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="200">
-
-* Set `"Ref_RasterFile"` in `config\config.json` to the name of your raster file
-        <img src="https://user-images.githubusercontent.com/28596024/60020903-34b1c280-9691-11e9-8cd9-294474b3c919.png" width="700">
-
-
-***
-***
 
 ## Create and train classifier
 ### Description:
