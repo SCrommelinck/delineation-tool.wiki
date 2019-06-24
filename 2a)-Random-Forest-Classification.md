@@ -92,7 +92,9 @@ Features used to train the classifier are derived for each line and stored as at
 
 If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS and check out the attribute table, each line should have the values for all attributes shown in Table 1.
 
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60017982-59566c00-968a-11e9-8af5-e02e46123821.png"   title="Calculated attributes" width="700">
+</p>
 
 
 
