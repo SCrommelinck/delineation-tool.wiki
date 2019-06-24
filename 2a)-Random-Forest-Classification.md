@@ -102,7 +102,7 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
 ## Label lines
 ### Description:
 Assign a value of zero (0) or one (1) for each line as _boundary_ attribute. 
-* _boundary _= 1 : line is useful for boundary delineation
+* _boundary_= 1 : line is useful for boundary delineation
 * _boundary_ = 0: lines is not useful for boundary delineation
 
 The _boundary_ value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
@@ -115,21 +115,22 @@ The _boundary_ value can be assigned either **manually** by selecting lines and 
 
 ### Steps:
 **Manually:**
-* Select lines to be labelled with _boundary _= 1 by clicking on features while pressing _Ctrl_
+* Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
 
         <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
 
-* Open attribute table, toggle editing mode and set _boundary _= 1 for all selected features
+* Open attribute table, toggle editing mode and set _boundary_= 1 for all selected features
 
         <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" width="700">
 
 **Semi-automatically:**
 This requires cadastral reference data. An additional attribute is calculated that captures the overlap between each line and the buffered cadastral reference.
 * Buffer the cadastral reference by a radius distance of e.g. 0.4m
-
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60020348-26af7200-9690-11e9-9960-229dd342bc9c.png" width="700">
 
         <img src="https://user-images.githubusercontent.com/28596024/60021290-0a143980-9692-11e9-9052-832208b7edac.png" width="700">
+</p>
 
 
 * Convert the cadastral reference data to a raster format. The raster should have the value 1 at locations of the cadastral reference buffer.
@@ -139,7 +140,7 @@ This requires cadastral reference data. An additional attribute is calculated th
         <img src="https://user-images.githubusercontent.com/28596024/60021374-316b0680-9692-11e9-9098-af58160a6b4e.png" width="700">
 
 * Save the raster to to `\share\input`
-        <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="700">
+        <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="200">
 
 * Set `"Ref_RasterFile"` in `config\config.json` to the name of your raster file
         <img src="https://user-images.githubusercontent.com/28596024/60020903-34b1c280-9691-11e9-8cd9-294474b3c919.png" width="700">
