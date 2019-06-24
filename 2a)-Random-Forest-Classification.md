@@ -42,7 +42,7 @@ Features used to train the classifier are derived for each line and stored as at
 ### Steps:
 * Download all folders from [GitHub](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/2_boundary_classification/Random%20Forest%20Classification)
 
-        ![](https://user-images.githubusercontent.com/28596024/60016263-fe227a80-9685-11e9-9f5a-f7a02b0841ac.png| width=700)
+        ![](https://user-images.githubusercontent.com/28596024/60016263-fe227a80-9685-11e9-9f5a-f7a02b0841ac.png)
 
 hallo
 
