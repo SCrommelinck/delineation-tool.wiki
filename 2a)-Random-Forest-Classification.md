@@ -49,13 +49,13 @@ The _boundary_ value can be assigned either
 ### Steps:
 **Manually:**
 * Create the _boundary_ attribute for your input lines. Open attribute table -> New Field
-<p align="center">
+
         <img src="https://user-images.githubusercontent.com/28596024/60023092-63ca3300-9695-11e9-8cf6-3c76821a3645.png"   title="Add boundary attribute" width="200">
-</p>
 
 * Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
-
+<p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
+</p>
 
 * Open attribute table, toggle editing mode and set _boundary_= 1 for all selected features
 
