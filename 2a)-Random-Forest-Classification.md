@@ -4,7 +4,7 @@ For Random Forest classification,  a set of features is calculated per line capt
 <p align="center">
   <img src="https://user-images.githubusercontent.com/28596024/59846890-534a4d80-9361-11e9-8102-cb30fd12c06c.PNG" title="Features calculated per line used by the Random Forest (RF) classifier for boundary classification." width="600">
 
-_Table 1: Features calculated per line used by the Random Forest (RF) classifier for boundary classification._
+_Table 1: Features calculated per line used by the Random Forest (RF) classifier for boundary classification._ font-size: 15px
 </p>
 
 
