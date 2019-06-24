@@ -1,5 +1,5 @@
 ### Description:
-For Random Forest classification,  a set of features is calculated per line capturing its geometry (i.e., length, number of vertices, azimuth, sinuosity) and its spatial context (i.e., gradients of RGB and DSM underlying the line). Table 1 shows all features being calculated, of which the first two are not used for the classification. These features together with the labels are used to train a Random Forest (RF) classifier. The label refers to a line being a 'boundary' or 'not boundary'. This label needs to manually assigned or can be derived from reference data. The trained classifier predicts boundary likelihoods for unseen testing data for which the same features have been calculated (Figure 1). The classification is based on the open-source [Scikit-learn RF implementation](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html).
+For Random Forest classification,  a set of features is calculated per line capturing its geometry (i.e., length, number of vertices, azimuth, sinuosity) and its spatial context (i.e., gradients of RGB and DSM underlying the line). Table 1 shows all features being calculated, of which the first two are not used for the classification. These features together with the labels are used to train a Random Forest (RF) classifier. The label refers to a line being a '_boundary_' or '_not boundary_'. This label needs to manually assigned or can be derived from reference data. The trained classifier predicts boundary likelihoods for unseen testing data for which the same features have been calculated (Figure 1). The classification is based on the open-source [Scikit-learn RF implementation](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html).
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/28596024/59846890-534a4d80-9361-11e9-8102-cb30fd12c06c.PNG" title="Features calculated per line used by the Random Forest (RF) classifier for boundary classification." width="600">
@@ -90,7 +90,7 @@ Features used to train the classifier are derived for each line and stored as at
 
         <img src="https://user-images.githubusercontent.com/28596024/60016120-88b6aa00-9685-11e9-9a03-04dcf1cf166b.png"   title="Calculate attributes" width="700">
 
-If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS and check out the attribute table, each line should have the values for all attributes shown in Table 1.
+If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS and check out the attribute table, each line should have values for all attributes shown in Table 1.
 
 <p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60017982-59566c00-968a-11e9-8af5-e02e46123821.png"   title="Calculated attributes" width="700">
@@ -101,29 +101,48 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
 
 ## Label lines
 ### Description:
-Assign a value of zero (0) or one (1) for each line as boundary attribute. 
-* boundary = 1 : line is useful for boundary delineation
-* boundary = 0: lines is not useful for boundary delineation
+Assign a value of zero (0) or one (1) for each line as _boundary_ attribute. 
+* _boundary _= 1 : line is useful for boundary delineation
+* _boundary_ = 0: lines is not useful for boundary delineation
 
-The boundary value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
+The _boundary_ value can be assigned either **manually** by selecting lines and setting their value accordingly or **semi-automatically** by comparing the overlap of the image segmentation lines with cadastral reference lines.
 
 ### Input:
-* image segmentation **lines** without boundary attribute `.shp`
+* image segmentation **lines** without _boundary_ attribute `.shp`
 
 ### Output:
-* image segmentation **lines** with boundary attribute `.shp`
+* image segmentation **lines** with _boundary_ attribute `.shp`
 
 ### Steps:
 **Manually:**
-* Select lines to be labelled with boundary = 1 by clicking on features while pressing _Ctrl_
+* Select lines to be labelled with _boundary _= 1 by clicking on features while pressing _Ctrl_
 
         <img src="https://user-images.githubusercontent.com/28596024/60018416-95d69780-968b-11e9-989c-58867da7fd63.png"   title="Select features" width="700">
 
-* Open attribute table, toggle editing mode and set boundary = 1 for all selected features
+* Open attribute table, toggle editing mode and set _boundary _= 1 for all selected features
 
         <img src="https://user-images.githubusercontent.com/28596024/60018682-42b11480-968c-11e9-82a7-b26a67137c0d.png" width="700">
 
 **Semi-automatically:**
+This requires cadastral reference data. An additional attribute is calculated that captures the overlap between each line and the buffered cadastral reference.
+* Buffer the cadastral reference by a radius distance of e.g. 0.4m
+
+        <img src="https://user-images.githubusercontent.com/28596024/60020348-26af7200-9690-11e9-9960-229dd342bc9c.png" width="700">
+
+        <img src="https://user-images.githubusercontent.com/28596024/60021290-0a143980-9692-11e9-9052-832208b7edac.png" width="700">
+
+
+* Convert the cadastral reference data to a raster format. The raster should have the value 1 at locations of the cadastral reference buffer.
+
+        <img src="https://user-images.githubusercontent.com/28596024/60020654-b8b77a80-9690-11e9-859c-8c6b493f8d8f.png" width="700">
+
+        <img src="https://user-images.githubusercontent.com/28596024/60021374-316b0680-9692-11e9-9098-af58160a6b4e.png" width="700">
+
+* Save the raster to to `\share\input`
+        <img src="https://user-images.githubusercontent.com/28596024/60021040-7cd0e500-9691-11e9-884c-8ba88322b1e5.png" width="700">
+
+* Set `"Ref_RasterFile"` in `config\config.json` to the name of your raster file
+        <img src="https://user-images.githubusercontent.com/28596024/60020903-34b1c280-9691-11e9-8cd9-294474b3c919.png" width="700">
 
 
 ***
