@@ -48,7 +48,7 @@ The _boundary_ value can be assigned either
 
 ### Steps:
 **Manually:**
-* Create the attribute boundary for your input lines. Open attribute table -> New Field
+* Create the _boundary_ attribute for your input lines. Open attribute table -> New Field
         <img src="https://user-images.githubusercontent.com/28596024/60023092-63ca3300-9695-11e9-8cf6-3c76821a3645.png"   title="Add boundary attribute" width="200">
 
 * Select lines to be labelled with _boundary_= 1 by clicking on features while pressing _Ctrl_
