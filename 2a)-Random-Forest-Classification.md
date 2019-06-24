@@ -45,13 +45,14 @@ Features used to train the classifier are derived for each line and stored as at
 ### Steps:
 * Download all folders from [GitHub](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/2_boundary_classification/Random%20Forest%20Classification)
 
-
-        <img src='https://user-images.githubusercontent.com/28596024/60014975-8dc62a00-9682-11e9-9fc4-e22f6e03050c.png'  title="Copied folders" width="500"/>
+<p align="center">
+        <img src='https://user-images.githubusercontent.com/28596024/60014975-8dc62a00-9682-11e9-9fc4-e22f6e03050c.png'  title="Copied folders" width="200"/>
+</p>
 
 * Save your input data to `\share\input`
 
 <p align="center">
-        <img src="https://user-images.githubusercontent.com/28596024/60016263-fe227a80-9685-11e9-9f5a-f7a02b0841ac.png"   title="Saved input data" width="500">
+        <img src="https://user-images.githubusercontent.com/28596024/60016263-fe227a80-9685-11e9-9f5a-f7a02b0841ac.png"   title="Saved input data" width="200">
 </p>
 
 * Set the following parameters in `config\config.json` according to your input data file names :
@@ -59,9 +60,9 @@ Features used to train the classifier are derived for each line and stored as at
     * `"RGB_RasterFile"`: name of your RGB orthoimage **raster** `.tif`
     * `"DSM_RasterFile"`: name of your DSM orthoimage **raster** `.tif` (optional)
 
-<p align="center">
+
         <img src="https://user-images.githubusercontent.com/28596024/60016044-57d67500-9685-11e9-9db2-1b26e856ed88.png"   title="Adjusted config file" width="500">
-</p>
+
 
 * open _Command Prompt_
     * Select the Windows start button > type `cmd`
