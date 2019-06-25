@@ -126,30 +126,30 @@ Features used to train the classifier are derived for each line and stored as at
 * open _Command Prompt_
     * Select the Windows start button > type `cmd`
 
-        <img src="https://user-images.githubusercontent.com/28596024/60015301-6d4a9f80-9683-11e9-9e6f-0b3df8cbea0b.png"   title="Command Prompt" width="500">
+        <img src="https://user-images.githubusercontent.com/28596024/60076237-565d8900-9727-11e9-852f-c7527c6d3e3d.png"   title="Command Prompt" width="500">
 
 * change the command promt's working directory to `\scripts`
     * copy the path to the `\scripts` folder
     * `cd path_to_folder\scripts`
 
-        <img src="https://user-images.githubusercontent.com/28596024/60015455-e0ecac80-9683-11e9-9361-f960367b2399.png"   title="Change working directory" width="500">
+        <img src="https://user-images.githubusercontent.com/28596024/60076292-78efa200-9727-11e9-9e87-196d79013f2f.png"   title="Change working directory" width="500">
 
 * start `main.py` with python 3
     * `python main.py`
 
-        <img src="https://user-images.githubusercontent.com/28596024/60015787-9ddf0900-9684-11e9-9efe-38dc01935fe9.png"   title="Start main.py" width="700">
+        <img src="https://user-images.githubusercontent.com/28596024/60076319-8efd6280-9727-11e9-90db-538c49aa73b0.png"   title="Start main.py" width="700">
 
 * start `test` modus
     * `--test`
 
-        <img src="https://user-images.githubusercontent.com/28596024/60015824-b2bb9c80-9684-11e9-8fb0-0b604b068ffd.png"   title="Start test modus" width="700">
+        <img src="https://user-images.githubusercontent.com/28596024/60076366-a9374080-9727-11e9-9f7a-ff173ce69177.png"   title="Start test modus" width="700">
 
 * calculate attributes
     * `-a`
 
-        <img src="https://user-images.githubusercontent.com/28596024/60016120-88b6aa00-9685-11e9-9a03-04dcf1cf166b.png"   title="Calculate attributes" width="700">
+        <img src="https://user-images.githubusercontent.com/28596024/60076606-44c8b100-9728-11e9-9d6e-5ddf8628df6b.png"   title="Calculate attributes" width="700">
 
-If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS and check out the attribute table, each line should have values for all attributes shown in Table 1.
+If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS and check out the attribute table, each line should have new attributes.
 
 <p align="center">
         <img src="https://user-images.githubusercontent.com/28596024/60017982-59566c00-968a-11e9-8af5-e02e46123821.png"   title="Calculated attributes" width="700">
@@ -183,5 +183,9 @@ If you now open the input shapefile `.shp` you saved to `\share\input` in a GIS 
 
 ***
 ***
+### General notes:
+* A log file containing information about the data processing is saved as `processing.txt` in `\share\temp`
 
+***
+***
 ### References:
