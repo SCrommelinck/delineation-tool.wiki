@@ -23,8 +23,10 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 * final cadastral boundary **lines** (`.shp`) 
 
 ### Steps:
-1. [**Load input data**](#StepI)
-2. [**Delineate and save boundaries**](#StepII)
+1. [**Install QGIS**](#Install-QGIS)
+2. [**Install BoundaryDelineation plugin**](#Install-BoundaryDelineation)
+3. [**Load input data**](#StepI)
+4. [**Delineate and save boundaries**](#StepII)
 * [**Get help**](#Get-help)
 * [**General notes**](#General-notes)
 * [**References**](#References)
@@ -32,7 +34,7 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 See below for details on each step.
 ***
 ***
-## <a name="StepI"></a>1. Load input data
+## <a name="StepI"></a>3. Load input data
 ### Goal:
 To load input data to be used during the interactive delineation.
 
@@ -74,7 +76,7 @@ You now have all required layers displayed in the layer panel:
 ***
 ***
 
-## <a name="StepII"></a>2. Delineate and save boundaries
+## <a name="StepII"></a>4. Delineate and save boundaries
 ### Goal:
 To interactively delineate final cadastral boundaries.
 
@@ -87,7 +89,50 @@ To interactively delineate final cadastral boundaries.
 * final cadastral boundary **polygons** (`.shp`) (optional)
 
 ### Steps:
-* 
+The plugin offers four functionalities to delineate boundaries ([Table 1](#Table1)).
+
+**Note:**
+* Select multiple lines or points by holding `Shift`
+* Unselect selected features by  holding `Ctrl`
+1. **Polygons**
+    * **What:** Connect lines surrounding a click or selection of lines 
+    * **How:** Click inside polygon or select lines around which to create a polygon
+    * **Shortcut:** `Ctrl + Alt + 1`
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60513840-79181080-9cd8-11e9-9f53-d640de26fe89.png" title="Polygons functionality - click inside polygon" width="700">  
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60514416-bb8e1d00-9cd9-11e9-99dd-e64d284892ce.png" title="Polygons functionality - select lines" width="700"> 
+    
+2. **Lines** 
+    * **What:** Connect endpoints of selected lines to a polygon regardless of `Simplified Segments` 
+    * **How:** Select lines for which endpoints should be closed to a polygon
+    * **Shortcut:** `Ctrl + Alt + 2`
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60514536-f85a1400-9cd9-11e9-8a6a-2777581b8310.png" title="Lines functionality - select lines" width="700"> 
+      
+3. **Vertices**
+    * **What:** Connect vertices along least-cost-path based on a selected attribute, e.g., boundary likelihood or line length
+    * **How:** Select vertices to be connected along least-cost-path based attribute selected in drop-down menu (selected vertices appear yellow)
+    * **Shortcut:** `Ctrl + Alt + 3`
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60514769-74545c00-9cda-11e9-9fac-059cbad96b85.png" title="Vertices functionality - select vertices" width="700"> 
+          
+4. **Manual**
+    * **What:** Manual delineation with the option to snap to input lines and vertices
+    * **How:** Connect manual clicks (enable snapping to snap your manual lines to existing layers)
+    * **Shortcut:** `Ctrl + Alt + 4`
+          <p> <img src="https://user-images.githubusercontent.com/28596024/60515253-82ef4300-9cdb-11e9-8a19-f360fa7d6307.png" title="Manual functionality - create lines manually " width="700"> 
+    
+
+***
+
+After creating a `Candidates` boundary with one of the functionalities, chosen one of the following options:
+* `Reject`: Reject feature in candidates layer. Deletes feature and restarts delineation.
+* `Accept`: Accept feature in candidates layer. Moves feature to final layer and restarts delineation.
+    * **Note**: if `Update edits` is enabled before clicking `Accept`, `Simplified Segments` will be updated according to edits you made in `Candidates` (e.g. `Manual` edits)
+* `Edit`: Edit feature in `Candidates` layer. Enables `Toggle Editing`.
+    * `Toggle Editing` enables all [QGIS editing functionalites](https://docs.qgis.org/2.18/en/docs/user_manual/working_with_vector/editing_geometry_attributes.html) (e.g. add, move, delete vertices or lines)
+***
+To save the lines you added to `Final`, click:
+* `Finish`: Finish boundary delineation. Removes `Candidates` layer and displays `Final` layer only.
+   * **Note**: if `Polygonize final layer` is enabled, `Final` **lines** will be transformed to **polygons** and displayed as `Final Polygons`
+
 ***
 ***
 ## <a name="Get-help"></a>Get help
@@ -99,9 +144,9 @@ The help tab in the plugin provides links to:
 ***
 ***
 ### General notes:
-* 
+* Most of the explanations in this wiki are provided in the tooltips of the plugin. Tooltips are little text boxes that appear when you hover with the mouse over a plugin button.
 
 ***
 ***
 ### References:
-* The GIS used for this wiki is the open source [QGIS](https://qgis.org).
+* The plugin's source can be downloaded from the  [QGIS plugin repository](https://plugins.qgis.org/plugins/BoundaryDelineation/).
