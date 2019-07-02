@@ -1,1 +1,107 @@
-xx
+### Description:
+Interactive delineation supports the creation of final cadastral boundaries. The interactive delineation is implemented in the open source geographic information system QGIS as _BoundaryDelineation_ plugin. The plugin contains different functionalities to delineate parcels from imagery ([Table 1](#Table1), [Figure 1](#Figure1)).
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/28596024/60505943-0b161e00-9cc5-11e9-8e44-035b46085dcd.png" title="Delineation functionalities of BoundaryDelineation QGIS plugin." width="600">
+
+<p align="center">
+<a name="Table1"><font size="1">Table 1:</a> Delineation functionalities of BoundaryDelineation QGIS plugin.</font>
+
+<p align="center">
+<img src="https://user-images.githubusercontent.com/28596024/60505997-2bde7380-9cc5-11e9-9126-ed5b95924361.png"   title="Interactive delineation functionalities: (a) connect lines surrounding a click, or (b) a selection of lines. (c) Close endpoints of selected lines to a polygon. (d) Connect lines along least-cost-path." width="500">
+
+<p align="center">
+<a name="Figure1"><font size="1">Figure 1:</a> Interactive delineation functionalities: (a) connect lines surrounding a click, or (b) a selection of lines. (c) Close endpoints of selected lines to a polygon. (d) Connect lines along least-cost-path..
+</p>
+
+### Input:
+* image segmentation **lines** (`.shp`) 
+    * with boundary likelihood as attribute (optional) 
+* RGB orthoimage **raster** (`.tif`)
+
+### Output:
+* final cadastral boundary **lines** (`.shp`) 
+
+### Steps:
+1. [**Load input data**](#StepI)
+2. [**Delineate and save boundaries**](#StepII)
+* [**Get help**](#Get-help)
+* [**General notes**](#General-notes)
+* [**References**](#References)
+
+See below for details on each step.
+***
+***
+## <a name="StepI"></a>1. Load input data
+### Goal:
+To load input data to be used during the interactive delineation.
+
+### Input:
+* image segmentation **lines** (`.shp`) 
+    * with boundary likelihood as attribute (optional) 
+* RGB orthoimage **raster** (`.tif`)
+
+### Output:
+* final cadastral boundary **lines** (`.shp`) 
+
+### Steps:
+* `Raster base map`: load RGB orthoimage **raster** (`.tif`) 
+    * select file from drop-down list if it is already opened in QGIS or load file by clicking on `...`
+* `Segments layer`: load image segmentation **lines** (`.shp`)
+    * select file from drop-down list if it is already opened in QGIS or load file by clicking on `...`
+    * simplify the input lines to remove zig-zagging along pixels by setting a desired _simplification tolerance_
+        * _simplification tolerance_ is a value in meters by which the line is simplified based on douglas-peuker (example: if the value is 1m, the simplified lines are straight for at least 1m before changing direction)
+        * _simplification tolerance_ should align with local (cadastral accuracy) requirements and the resolution of the input image (see tooltip in plugin for example values)
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60510668-436f2980-9cd0-11e9-85fd-9a74c9a82ef3.png" title="Step I in BoundaryDelineation plugin" width="900">      
+* `Output`: save output final cadastral boundary **lines** (`.shp`) 
+    * leave empty to create temporary layer (which can be saved later) or define path to save final cadastral boundary layer by clicking on `...` 
+* `Its4land Proejct`: load input data saved on the its4land platform
+    * Load test data by clicking `Connect`|`Ensoka`|`Ensoka`|`Load as segments layer`
+* `Add length attribute`: enable to add a length attribute to the `segments layer`, which can be used for least-cost-path calculation of the `Vertices` functionality in `StepII` 
+    <p> <img src="https://user-images.githubusercontent.com/28596024/60509438-284eea80-9ccd-11e9-8a97-0ae775e59949.png" title="Step I in BoundaryDelineation plugin" width="500">  
+* `Process`: simplifies `Segments layer` into `Simplified Segments` ( **lines**) based on _simplification tolerance_ and creates `Vertices` (**points**) at intersections of lines in `Segments layer`
+    <p> <img src="https://user-images.githubusercontent.com/28596024/60509506-5c2a1000-9ccd-11e9-93fd-473dbea5f6dc.png" title="Step I in BoundaryDelineation plugin" width="500"> 
+
+You now have all required layers displayed in the layer panel:
+* `Simplified Segments`: simplified **lines** loaded as `Segments layer` (`.shp`)
+* `Vertices`: **points** at intersections of `Simplified Segments` (`.shp`)
+* `Candidates`: boundary **lines** that you are currently delineating (`.shp`)
+* `Final`: boundary **lines** that you would like to save (`.shp`)
+* RGB orthoimage **raster** (`.tif`) you loaded as `Raster base map` 
+* image segmentation **lines** (`.shp`)  you loaded as `Segments layer`
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60509713-ebcfbe80-9ccd-11e9-8e29-296400405458.png" title="Step I in BoundaryDelineation plugin" width="900"> 
+    
+***
+***
+
+## <a name="StepII"></a>2. Delineate and save boundaries
+### Goal:
+To interactively delineate final cadastral boundaries.
+
+### Input:
+* simplified image segmentation **lines** (`.shp`)
+* vertices at intersections of image segmentation **lines** (`.shp`)
+
+### Output:
+* final cadastral boundary **lines** (`.shp`) 
+* final cadastral boundary **polygons** (`.shp`) (optional)
+
+### Steps:
+* 
+***
+***
+## <a name="Get-help"></a>Get help
+The help tab in the plugin provides links to:
+* the  <a href="https://its4land.com/automate-it-wp5/">project website </a> and 
+* a <a href="https://www.youtube.com/watch?v=GrDv8fW53Fs">YouToube manual </a> showing how to use the plugin
+    <p> <img src="https://user-images.githubusercontent.com/28596024/60507426-6f86ac80-9cc8-11e9-9315-810eca7309e0.png" title="Help tab in BoundaryDelineation plugin" width="500">  
+    
+***
+***
+### General notes:
+* 
+
+***
+***
+### References:
+* The GIS used for this wiki is the open source [QGIS](https://qgis.org).
