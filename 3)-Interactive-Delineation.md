@@ -36,8 +36,9 @@ See below for details on each step.
 ## <a name="Install-QGIS"></a>1. Install QGIS & BoundaryDelineation plugin
 * Install `QGIS3`, which is a free and open source GIS on your computer by downloading the [QGIS installer](https://qgis.org/en/site/forusers/download.html)
     *  instructions on how to install the software are provided on the [QGIS website](https://www.qgis.org/en/site/forusers/alldownloads.html?highlight=install)
-* Install `BoundaryDelineation` plugin from the [QGIS plugin repository](https://www.qgis.org/en/site/forusers/alldownloads.html?highlight=install)
+* Install `BoundaryDelineation` plugin from the `QGIS Plugin Manager` 
     *  instructions on how to install the a plugin are provided on the [QGIS website](https://docs.qgis.org/2.8/en/docs/training_manual/qgis_plugins/fetching_plugins.html) and in the [Get help](#Get-help) section of this wiki
+    * the plugin's source can be downloaded from the  [QGIS plugin repository](https://plugins.qgis.org/plugins/BoundaryDelineation/)
       <p> <img src="https://user-images.githubusercontent.com/28596024/60661077-755fc780-9e59-11e9-9fb2-300f74d5366c.png" width="700"> 
 ***
 ***
@@ -151,9 +152,10 @@ The help tab in the plugin provides links to:
 ***
 ***
 ### General notes:
-* Most of the explanations in this wiki are provided in message boxes in QGIS and tooltips in the plugin. Tooltips are little text boxes that appear when you hover with the mouse over a plugin button.
+* Most of the explanations in this wiki are provided in message boxes in QGIS and tooltips in the plugin
+    * tooltips are little text boxes that appear when you hover with the mouse over a plugin button.
 
 ***
 ***
 ### References:
-* The plugin's source can be downloaded from the  [QGIS plugin repository](https://plugins.qgis.org/plugins/BoundaryDelineation/).
+* The plugin's source can be downloaded from the  [QGIS plugin repository](https://plugins.qgis.org/plugins/BoundaryDelineation/)

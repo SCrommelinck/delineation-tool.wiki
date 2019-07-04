@@ -3,6 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="65bd36d9-96ae-44a9-ab95-45c6388fdc51" name="Default" comment="">
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/3)-Interactive-Delineation.md" afterPath="$PROJECT_DIR$/3)-Interactive-Delineation.md" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -32,7 +33,7 @@
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
               <first_editor relative-caret-position="668">
-                <caret line="153" column="104" lean-forward="false" selection-start-line="153" selection-start-column="104" selection-end-line="153" selection-end-column="104" />
+                <caret line="155" column="7" lean-forward="false" selection-start-line="155" selection-start-column="7" selection-end-line="155" selection-end-column="7" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -256,7 +257,14 @@
       <option name="project" value="LOCAL" />
       <updated>1562237585033</updated>
     </task>
-    <option name="localTasksCounter" value="6" />
+    <task id="LOCAL-00006" summary="xxx">
+      <created>1562237613846</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1562237613846</updated>
+    </task>
+    <option name="localTasksCounter" value="7" />
     <servers />
   </component>
   <component name="ToolWindowManager">
@@ -409,7 +417,7 @@
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="668">
-            <caret line="153" column="104" lean-forward="false" selection-start-line="153" selection-start-column="104" selection-end-line="153" selection-end-column="104" />
+            <caret line="155" column="7" lean-forward="false" selection-start-line="155" selection-start-column="7" selection-end-line="155" selection-end-column="7" />
             <folding />
           </first_editor>
           <second_editor />
