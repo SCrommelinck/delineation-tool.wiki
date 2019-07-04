@@ -23,10 +23,9 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 * final cadastral boundary **lines** (`.shp`) 
 
 ### Steps:
-1. [**Install QGIS**](#Install-QGIS)
-2. [**Install BoundaryDelineation plugin**](#Install-BoundaryDelineation)
-3. [**Load input data**](#StepI)
-4. [**Delineate and save boundaries**](#StepII)
+1. [**Install QGIS & BoundaryDelineation plugin**](#Install-QGIS)
+2. [**Load input data**](#StepI)
+3. [**Delineate and save boundaries**](#StepII)
 * [**Get help**](#Get-help)
 * [**General notes**](#General-notes)
 * [**References**](#References)
@@ -34,7 +33,15 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 See below for details on each step.
 ***
 ***
-## <a name="StepI"></a>3. Load input data
+## <a name="Install-QGIS"></a>1. Install QGIS & BoundaryDelineation plugin
+* Install `QGIS3`, which is a free and open source GIS on your computer by downloading the [QGIS installer](https://qgis.org/en/site/forusers/download.html)
+    *  instructions on how to install the software are provided on the [QGIS website](https://www.qgis.org/en/site/forusers/alldownloads.html?highlight=install)
+* Install `BoundaryDelineation` plugin from the [QGIS plugin repository](https://www.qgis.org/en/site/forusers/alldownloads.html?highlight=install)
+    *  instructions on how to install the a plugin are provided on the [QGIS website](https://docs.qgis.org/2.8/en/docs/training_manual/qgis_plugins/fetching_plugins.html) and in the [Get help](#Get-help) section of this wiki
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60661077-755fc780-9e59-11e9-9fb2-300f74d5366c.png" width="700"> 
+***
+***
+## <a name="StepI"></a>2. Load input data
 ### Goal:
 To load input data to be used during the interactive delineation.
 
@@ -76,7 +83,7 @@ You now have all required layers displayed in the layer panel:
 ***
 ***
 
-## <a name="StepII"></a>4. Delineate and save boundaries
+## <a name="StepII"></a>3. Delineate and save boundaries
 ### Goal:
 To interactively delineate final cadastral boundaries.
 
@@ -138,13 +145,13 @@ To save the lines you added to `Final`, click:
 ## <a name="Get-help"></a>Get help
 The help tab in the plugin provides links to:
 * the  <a href="https://its4land.com/automate-it-wp5/">project website </a> and 
-* a <a href="https://www.youtube.com/watch?v=GrDv8fW53Fs">YouToube manual </a> showing how to use the plugin
+* a <a href="https://www.youtube.com/watch?v=GrDv8fW53Fs">YouToube manual </a> showing how to install and use the plugin
     <p> <img src="https://user-images.githubusercontent.com/28596024/60507426-6f86ac80-9cc8-11e9-9315-810eca7309e0.png" title="Help tab in BoundaryDelineation plugin" width="500">  
     
 ***
 ***
 ### General notes:
-* Most of the explanations in this wiki are provided in the tooltips of the plugin. Tooltips are little text boxes that appear when you hover with the mouse over a plugin button.
+* Most of the explanations in this wiki are provided in message boxes in QGIS and tooltips in the plugin. Tooltips are little text boxes that appear when you hover with the mouse over a plugin button.
 
 ***
 ***
