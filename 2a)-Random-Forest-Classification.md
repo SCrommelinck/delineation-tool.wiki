@@ -37,7 +37,7 @@ See below for details on each step.
 ## <a name="Label-lines"></a>1. Label lines
 ### Goal:
 To assign a value of **0** or **1** for each line as _boundary_ attribute in the training data. 
-* _boundary_= **1** : line is useful for boundary delineation
+* _boundary_ = **1** : line is useful for boundary delineation
 * _boundary_ = **0**: lines is not useful for boundary delineation
 
 The _boundary_ value can be assigned either 
