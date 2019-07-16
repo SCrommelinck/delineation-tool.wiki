@@ -3,6 +3,8 @@
   <component name="ChangeListManager">
     <list default="true" id="65bd36d9-96ae-44a9-ab95-45c6388fdc51" name="Default" comment="">
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/2)-Boundary-Classification.md" afterPath="$PROJECT_DIR$/2)-Boundary-Classification.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/References.md" afterPath="$PROJECT_DIR$/References.md" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -66,12 +68,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="References.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="References.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/References.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="0">
-                <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="150" />
+              <first_editor relative-caret-position="273">
+                <caret line="6" column="309" lean-forward="false" selection-start-line="6" selection-start-column="309" selection-end-line="6" selection-end-column="309" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -92,7 +94,7 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="_Footer.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="_Footer.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/_Footer.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
@@ -109,8 +111,8 @@
         <entry file="file://$PROJECT_DIR$/2)-Boundary-Classification.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="0">
-                <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+              <first_editor relative-caret-position="399">
+                <caret line="12" column="292" lean-forward="false" selection-start-line="12" selection-start-column="292" selection-end-line="12" selection-end-column="292" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -163,6 +165,8 @@
         <option value="$PROJECT_DIR$/Home.md" />
         <option value="$PROJECT_DIR$/_Sidebar.md" />
         <option value="$PROJECT_DIR$/_Footer.md" />
+        <option value="$PROJECT_DIR$/2)-Boundary-Classification.md" />
+        <option value="$PROJECT_DIR$/References.md" />
       </list>
     </option>
   </component>
@@ -415,7 +419,14 @@
       <option name="project" value="LOCAL" />
       <updated>1563267915497</updated>
     </task>
-    <option name="localTasksCounter" value="16" />
+    <task id="LOCAL-00016" summary="xxx">
+      <created>1563267920596</created>
+      <option name="number" value="00016" />
+      <option name="presentableId" value="LOCAL-00016" />
+      <option name="project" value="LOCAL" />
+      <updated>1563267920596</updated>
+    </task>
+    <option name="localTasksCounter" value="17" />
     <servers />
   </component>
   <component name="ToolWindowManager">
@@ -719,17 +730,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/2)-Boundary-Classification.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="0">
-            <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/2a)-Random-Forest-Classification.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
@@ -746,17 +746,6 @@
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="3087">
             <caret line="147" column="85" lean-forward="false" selection-start-line="164" selection-start-column="151" selection-end-line="164" selection-end-column="257" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/References.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="0">
-            <caret line="0" column="0" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="150" />
             <folding />
           </first_editor>
           <second_editor />
@@ -801,6 +790,28 @@
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="42">
             <caret line="0" column="170" lean-forward="false" selection-start-line="0" selection-start-column="170" selection-end-line="0" selection-end-column="170" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/2)-Boundary-Classification.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="399">
+            <caret line="12" column="292" lean-forward="false" selection-start-line="12" selection-start-column="292" selection-end-line="12" selection-end-column="292" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/References.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="273">
+            <caret line="6" column="309" lean-forward="false" selection-start-line="6" selection-start-column="309" selection-end-line="6" selection-end-column="309" />
             <folding />
           </first_editor>
           <second_editor />
