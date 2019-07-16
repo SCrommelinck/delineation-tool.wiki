@@ -29,8 +29,6 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 * [**Get help**](#Get-help)
 * [**General notes**](#General-notes)
 * [**References**](#References)
-
-See below for details on each step.
 ***
 ***
 ## <a name="Install-QGIS"></a>1. Install QGIS & BoundaryDelineation plugin

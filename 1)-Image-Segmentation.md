@@ -1,5 +1,5 @@
 ### Description:
-Image segmentation groups similar pixels into segments. The segmentation delivers closed contours capturing the outlines of visible objects ([Figure 1](#Figure1)). In this wiki, the use of [Multiscale Combinatorial Grouping (MCG)](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/mcg/#) is described. MCG is a free and open source method developed by Berkley University that we have modified for georeferenced remote sensing imagery. The [source code](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/mcg/#code) is pre-complied to be used in [Matlab](https://mathworks.com/products/matlab.html) under Linux.
+Image segmentation groups similar pixels into segments. The segmentation delivers closed contours capturing the outlines of visible objects ([Figure 1](#Figure1)). In this wiki, the use of [Multiscale Combinatorial Grouping (MCG)](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/mcg/#) is described. MCG is an open source method developed by Berkley University, which we have modified for georeferenced remote sensing imagery. The [source code](https://www2.eecs.berkeley.edu/Research/Projects/CS/vision/grouping/mcg/#code) is pre-complied to be used in [Matlab](https://mathworks.com/products/matlab.html) under Linux.
 <p align="center">
   <img src="https://user-images.githubusercontent.com/28596024/60792796-a0526000-a166-11e9-9b8e-dc6b8966ecbc.png" title="Image segmentation" width="600">
 <p align="center">
@@ -38,7 +38,7 @@ After applying MGC image segmentation, we convert the MCG raster to vector lines
 * [**General notes**](#General-notes)
 * [**References**](#References)
 
-See below for details on each step.
+
 ***
 ***
 ## <a name="Install-MCG"></a>1. Install Matlab & MCG image segmentation
@@ -50,21 +50,22 @@ See below for details on each step.
             
 ## <a name="Prepare-input"></a>2. Prepare input orthoimage
 Depending on the memory capacity of your computer, you might have to clip your RGB orthoimage **raster** (`.tif`) into tiles that do not exceed 10,000 x 10,000 pixels.
-* Open your orthoimage in QGIS
+* Clip orthoimage into tiles of max. 10,000 x 10,000 pixels
+    * Open your orthoimage in QGIS
     * Right click your orthoimage | `Export` | `Save As...` | Enable `Create VRT`| Define a file name with `...` | Set VRT Tiles `max columns` and `max rows` to `10000 ` or lower | Click `OK`
         <p> <img src="https://user-images.githubusercontent.com/28596024/60668380-19526e80-9e6c-11e9-95c2-ee00173bd958.png" width="500">  
          
          * Alternatively, you can clip your orthoimage in the `OSGeo4W` shell with `gdalwarp -crop_to_cutline -cutline clip.shp orthoimage.tif orthoimage_clipped.tif`
 
-Create a world file for each tiled orthoimage
-* Open `OSGeo4W` shell 
-     * Select the Windows start button > type `OSGeo4W`
-     * Change the shells's working directory to your tiled orthoimages
-        * `cd path_to_folder`
-            <p> <img src="https://user-images.githubusercontent.com/28596024/60669427-941c8900-9e6e-11e9-8be8-846de5266ae0.png"   title="Change working directory" width="500">
-     * Create a `.tfw` file describing the georeference of your orthoimage. The orthoimage will not be changed.
-        * `gdal_translate -co "TFW=YES" orthoimage.tif orthoimage_translated.tif`
-            <p> <img src="https://user-images.githubusercontent.com/28596024/60669544-dcd44200-9e6e-11e9-8cfb-62f069ce6515.png"   title="gdal_translate" width="500">        
+* Create a world file for each tiled orthoimage
+    * Open `OSGeo4W` shell 
+         * Select the Windows start button > type `OSGeo4W`
+         * Change the shells's working directory to your tiled orthoimages
+            * `cd path_to_folder`
+                <p> <img src="https://user-images.githubusercontent.com/28596024/60669427-941c8900-9e6e-11e9-8be8-846de5266ae0.png"   title="Change working directory" width="500">
+         * Create a `.tfw` file describing the georeference of your orthoimage. The orthoimage will not be changed.
+            * `gdal_translate -co "TFW=YES" orthoimage.tif orthoimage_translated.tif`
+                <p> <img src="https://user-images.githubusercontent.com/28596024/60669544-dcd44200-9e6e-11e9-8cfb-62f069ce6515.png"   title="gdal_translate" width="500">        
  
 ## <a name="Run-MCG"></a>3. Run MCG
 * Save your RGB orthoimage **raster** (`.tif`) and the corresponding world file (`.tfw`) both having the same name to `\MCG\pre-trained\demos\data`

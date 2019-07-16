@@ -30,8 +30,6 @@ A set of features is calculated per line capturing its geometry and its spatial 
 4. [**Predict boundary likelihoods**](#Predict-boundary-likelihood)
 * [**General notes**](#General-notes)
 * [**References**](#References)
-
-See below for details on each step.
 ***
 ***
 ## <a name="Label-lines"></a>1. Label lines
