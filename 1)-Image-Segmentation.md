@@ -117,7 +117,7 @@ The result of `mcg.m` are binary rasters, in which the value **1** is assigned t
 To reduce the number of irrelevant lines produced through over-segmentation, lines can be simplified through filtering: lines around areas smaller than 30 m<sup>2</sup> are merged to the neighboring segments, which reduces the line count by roughly 80%. According to our visual inspections, this post-processing removes artefacts in the segmentation results and keeps outlines of large objects being more relevant for cadastral mapping.
 
 **Simplify segment lines**
-* Download the toolbox from [Github](https://github.com/SCrommelinck/Delineation-Tool/blob/master/v3.0/3_interactive_delineation/SimplifySegmentation.tbx) that contains our tool `SimplifySegmentation`
+* Download the ArcGIS toolbox from [Github](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/3_interactive_delineation/ArcGIS) that contains our tool `SimplifySegmentation`
     * `SimplifySegmentation` is a tool created with the `Model Builder` that combines different ArcGIS toolbox functionalities:
         <p> <img src="https://user-images.githubusercontent.com/28596024/61037770-fbd15780-a3cb-11e9-89a6-03b00226bde5.png" title="SimplifySegmentation ArcGIS" width="700"> 
 * Add the downloaded toolbox in ArcMap
@@ -162,7 +162,7 @@ The post-processing steps described in ArcGIS can also be performed in QGIS.
                    "output": centerlines})</pre>
 
 **Simplify segment lines**
-* We created the same `SimplifySegmentation` tool with the Processing Modeler in QGIS that we created before in ArcGIS. You can download it from [GitHub](XXX). However, we observed that it runs less stable for larger data sets.
+* We created the same `SimplifySegmentation` tool with the Processing Modeler in QGIS that we created before in ArcGIS. Download the QGIS toolbox from [Github](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/3_interactive_delineation/QGIS). However, we observed that it runs less stable for larger data sets.
         <p> <img src="https://user-images.githubusercontent.com/28596024/61209358-d1e4a180-a6f9-11e9-97f4-a40d88990f5b.png" title="SimplifySegmentation QGIS" width="500">
 ***
 ***
