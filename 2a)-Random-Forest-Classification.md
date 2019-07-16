@@ -1,5 +1,5 @@
 ### Description:
-A set of features is calculated per line capturing its geometry and its spatial context. [Table 1](#Table1) shows all features being calculated, of which the first two are not used for the classification. Together with a boundary label, the features  are used to train a Random Forest (RF) classifier. The boundary label refers to a line being a _boundary_ (**1**) or _not boundary_ (**0**). This label is assigned manually or  derived from reference data. The trained classifier predicts boundary likelihoods for unseen testing data without a boundary label ([Figure 1](#Figure1)). The classification is based on the open-source [Scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) RF implementation.
+A set of features is calculated per line capturing its geometry and its spatial context. [Table 1](#Table1) shows all features being calculated, of which the first two are not used for the classification. Together with a boundary label, the features  are used to train a Random Forest (RF) classifier. The boundary label refers to a line being a _boundary_ (**1**) or _not boundary_ (**0**). This label is assigned manually or  derived from reference data. The trained classifier predicts boundary likelihoods for unseen testing data without a boundary label ([Figure 1](#Figure1)). The classification is based on the [open-source Scikit-learn RF implementation](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html) .
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/28596024/59846890-534a4d80-9361-11e9-8102-cb30fd12c06c.PNG" title="Features calculated per line used by the Random Forest (RF) classifier for boundary classification." width="600">
@@ -36,7 +36,7 @@ A set of features is calculated per line capturing its geometry and its spatial 
 ### Goal:
 To assign a value of **0** or **1** for each line as _boundary_ attribute in the training data. 
 * _boundary_ = **1** : line is useful for boundary delineation
-* _boundary_ = **0**: lines is not useful for boundary delineation
+* _boundary_ = **0** : lines is not useful for boundary delineation
 
 The _boundary_ value can be assigned either 
 * [**manually**](#manually) by selecting lines and setting their value accordingly or 
@@ -109,28 +109,28 @@ To calculate features required to train the classifier and to save them as attri
         <p> <img src="https://user-images.githubusercontent.com/28596024/60023240-b60b5400-9695-11e9-8e08-b460289d7a6c.png"   title="config.json" width="700">
 
 
-* open _Command Prompt_
+* Open _Command Prompt_
     * Select the Windows start button > type `cmd`
         <p> <img src="https://user-images.githubusercontent.com/28596024/60076237-565d8900-9727-11e9-852f-c7527c6d3e3d.png"   title="Command Prompt" width="700">
 
-* change the command promt's working directory to `\scripts`
+* Change the command promt's working directory to `\scripts`
     * copy the path to the `\scripts` folder
     * `cd path_to_folder\scripts`
         <p> <img src="https://user-images.githubusercontent.com/28596024/60076292-78efa200-9727-11e9-9e87-196d79013f2f.png"   title="Change working directory" width="700">
 
-* start `main.py` with [Python](https://www.python.org/)
+* Start `main.py` with [Python](https://www.python.org/)
     * `python main.py`
         <p> <img src="https://user-images.githubusercontent.com/28596024/60076319-8efd6280-9727-11e9-90db-538c49aa73b0.png"   title="python main.py" width="700">
 
-* start `test` modus
+* Start `test` modus
     * `--test`
         <p> <img src="https://user-images.githubusercontent.com/28596024/60076366-a9374080-9727-11e9-9f7a-ff173ce69177.png"   title="--test" width="700">
 
-* calculate attributes
+* Calculate attributes
     * `-a`
         <p> <img src="https://user-images.githubusercontent.com/28596024/60076606-44c8b100-9728-11e9-9d6e-5ddf8628df6b.png"   title="-a" width="700">
 
-If you now open the input shapefile  (`.shp`) you saved to `\share\input` in a GIS and check out the attribute table, each line should have new attributes.
+If you now open the input shapefile  (`.shp`) you saved to `\share\input` in a GIS and check out the attribute table. Each line should have new attributes.
         <p> <img src="https://user-images.githubusercontent.com/28596024/60084842-8feac000-9738-11e9-99be-3a317ca1332b.png"   title="Calculated attributes" width="700">
 
 Attribute description:

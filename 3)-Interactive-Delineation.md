@@ -11,7 +11,7 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 <img src="https://user-images.githubusercontent.com/28596024/60505997-2bde7380-9cc5-11e9-9126-ed5b95924361.png"   title="Interactive delineation functionalities: (a) connect lines surrounding a click, or (b) a selection of lines. (c) Close endpoints of selected lines to a polygon. (d) Connect lines along least-cost-path." width="500">
 
 <p align="center">
-<a name="Figure1"><font size="1">Figure 1:</a> Interactive delineation functionalities: (a) connect lines surrounding a click, or (b) a selection of lines. (c) Close endpoints of selected lines to a polygon. (d) Connect lines along least-cost-path..
+<a name="Figure1"><font size="1">Figure 1:</a> Interactive delineation functionalities: (a) connect lines surrounding a click, or (b) a selection of lines. (c) Close endpoints of selected lines to a polygon. (d) Connect lines along least-cost-path.
 </p>
 
 ### Input:
@@ -37,7 +37,7 @@ Interactive delineation supports the creation of final cadastral boundaries. The
 * Install `BoundaryDelineation` plugin from the `QGIS Plugin Manager` 
     *  instructions on how to install the a plugin are provided on the [QGIS website](https://docs.qgis.org/2.8/en/docs/training_manual/qgis_plugins/fetching_plugins.html) and in the [Get help](#Get-help) section of this wiki
     * the plugin's source can be downloaded from the  [QGIS plugin repository](https://plugins.qgis.org/plugins/BoundaryDelineation/)
-      <p> <img src="https://user-images.githubusercontent.com/28596024/60661077-755fc780-9e59-11e9-9fb2-300f74d5366c.png" width="700"> 
+      <p> <img src="https://user-images.githubusercontent.com/28596024/60661077-755fc780-9e59-11e9-9fb2-300f74d5366c.png" title="BoundaryDelineation plugin in QGIS plugin repository"width="700"> 
 ***
 ***
 ## <a name="StepI"></a>2. Load input data

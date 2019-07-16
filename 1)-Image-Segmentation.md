@@ -144,7 +144,7 @@ To reduce the number of irrelevant lines produced through over-segmentation, lin
         <p> <img src="https://user-images.githubusercontent.com/28596024/61038928-27554180-a3ce-11e9-8073-f4b582b2766e.png" title="SimplifySegmentation ArcGIS" width="300">
 ***
 ***
-#### Open source alternatives (optional)
+### Open source alternatives (optional)
 
 The steps described in ArcGIS can also be performed in free GIS software such as QGIS or the OSGeo4W. 
 
