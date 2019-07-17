@@ -2,6 +2,7 @@ Welcome to the Delineation-Tool wiki!
 
 This wiki provides guidance on how to use each of the steps in the delineation tool.
 
+The test data used for this wiki is provided <a href="https://github.com/SCrommelinck/Delineation-Tool/tree/master/testdata">here</a>.
 <ul>
 <a href="https://github.com/SCrommelinck/Delineation-Tool/wiki">Home</a>
 <ul>
