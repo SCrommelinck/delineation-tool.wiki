@@ -71,7 +71,7 @@ To create a classifier model based on training data and apply it to testing data
 * 5-band image tiles **raster** (`.tif`) for testing with prediction
 
 ### Steps:
-* run [`CNN.py`](genhttps://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/2_boundary_classification/Convolutional Neural Network Classification)
+* run [`CNN.py`](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/2_boundary_classification/Convolutional Neural Network Classification)
 
 ***
 ***
