@@ -3,6 +3,7 @@
   <component name="ChangeListManager">
     <list default="true" id="65bd36d9-96ae-44a9-ab95-45c6388fdc51" name="Default" comment="">
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md" afterPath="$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md" />
     </list>
     <option name="EXCLUDED_CONVERTED_TO_IGNORED" value="true" />
     <option name="TRACKING_ENABLED" value="true" />
@@ -18,8 +19,8 @@
         <entry file="file://$PROJECT_DIR$/2a)-Random-Forest-Classification.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="3570">
-                <caret line="170" column="136" lean-forward="false" selection-start-line="170" selection-start-column="136" selection-end-line="170" selection-end-column="136" />
+              <first_editor relative-caret-position="122">
+                <caret line="141" column="33" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="210" selection-end-column="73" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -27,12 +28,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="2b)-Convolutional-Neural-Network-Classification.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="2b)-Convolutional-Neural-Network-Classification.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="0">
-                <caret line="0" column="16" lean-forward="false" selection-start-line="0" selection-start-column="16" selection-end-line="0" selection-end-column="16" />
+              <first_editor relative-caret-position="544">
+                <caret line="47" column="4" lean-forward="false" selection-start-line="47" selection-start-column="4" selection-end-line="47" selection-end-column="4" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -57,8 +58,8 @@
         <entry file="file://$PROJECT_DIR$/1)-Image-Segmentation.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="1638">
-                <caret line="78" column="20" lean-forward="false" selection-start-line="78" selection-start-column="20" selection-end-line="78" selection-end-column="20" />
+              <first_editor relative-caret-position="321">
+                <caret line="128" column="143" lean-forward="false" selection-start-line="128" selection-start-column="15" selection-end-line="128" selection-end-column="143" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -66,7 +67,7 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="Home.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="Home.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/Home.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
@@ -122,7 +123,7 @@
         <entry file="file://$PROJECT_DIR$/2)-Boundary-Classification.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="252">
+              <first_editor relative-caret-position="378">
                 <caret line="12" column="292" lean-forward="false" selection-start-line="12" selection-start-column="292" selection-end-line="12" selection-end-column="292" />
                 <folding />
               </first_editor>
@@ -167,6 +168,8 @@
       <find>check out</find>
       <find>* open</find>
       <find>to the name of</find>
+      <find>python</find>
+      <find>http</find>
     </findStrings>
   </component>
   <component name="Git.Settings">
@@ -185,10 +188,10 @@
         <option value="$PROJECT_DIR$/2)-Boundary-Classification.md" />
         <option value="$PROJECT_DIR$/1)-Image-Segmentation.md" />
         <option value="$PROJECT_DIR$/2a)-Random-Forest-Classification.md" />
-        <option value="$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md" />
         <option value="$PROJECT_DIR$/3)-Interactive-Delineation.md" />
         <option value="$PROJECT_DIR$/References.md" />
         <option value="$PROJECT_DIR$/Home.md" />
+        <option value="$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md" />
       </list>
     </option>
   </component>
@@ -230,8 +233,8 @@
           </PATH>
         </subPane>
       </pane>
-      <pane id="Scope" />
       <pane id="Scratches" />
+      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
@@ -483,14 +486,21 @@
       <option name="project" value="LOCAL" />
       <updated>1563367939612</updated>
     </task>
-    <option name="localTasksCounter" value="22" />
+    <task id="LOCAL-00022" summary="xxx">
+      <created>1563440023574</created>
+      <option name="number" value="00022" />
+      <option name="presentableId" value="LOCAL-00022" />
+      <option name="project" value="LOCAL" />
+      <updated>1563440023574</updated>
+    </task>
+    <option name="localTasksCounter" value="23" />
     <servers />
   </component>
   <component name="ToolWindowManager">
     <frame x="1911" y="-124" width="1938" height="1168" extended-state="6" />
     <editor active="true" />
     <layout>
-      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.095059074" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.0972073" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
       <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
       <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
@@ -997,55 +1007,11 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/2)-Boundary-Classification.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="252">
-            <caret line="12" column="292" lean-forward="false" selection-start-line="12" selection-start-column="292" selection-end-line="12" selection-end-column="292" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/1)-Image-Segmentation.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="1638">
-            <caret line="78" column="20" lean-forward="false" selection-start-line="78" selection-start-column="20" selection-end-line="78" selection-end-column="20" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="0">
-            <caret line="0" column="16" lean-forward="false" selection-start-line="0" selection-start-column="16" selection-end-line="0" selection-end-column="16" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/3)-Interactive-Delineation.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="819">
             <caret line="39" column="181" lean-forward="false" selection-start-line="39" selection-start-column="181" selection-end-line="39" selection-end-column="181" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/2a)-Random-Forest-Classification.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="3570">
-            <caret line="170" column="136" lean-forward="false" selection-start-line="170" selection-start-column="136" selection-end-line="170" selection-end-column="136" />
             <folding />
           </first_editor>
           <second_editor />
@@ -1068,6 +1034,50 @@
         <state split_layout="SPLIT">
           <first_editor relative-caret-position="105">
             <caret line="4" column="134" lean-forward="false" selection-start-line="4" selection-start-column="134" selection-end-line="4" selection-end-column="134" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/2a)-Random-Forest-Classification.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="122">
+            <caret line="141" column="33" lean-forward="false" selection-start-line="0" selection-start-column="0" selection-end-line="210" selection-end-column="73" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/2)-Boundary-Classification.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="378">
+            <caret line="12" column="292" lean-forward="false" selection-start-line="12" selection-start-column="292" selection-end-line="12" selection-end-column="292" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/1)-Image-Segmentation.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="321">
+            <caret line="128" column="143" lean-forward="false" selection-start-line="128" selection-start-column="15" selection-end-line="128" selection-end-column="143" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/2b)-Convolutional-Neural-Network-Classification.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="544">
+            <caret line="47" column="4" lean-forward="false" selection-start-line="47" selection-start-column="4" selection-end-line="47" selection-end-column="4" />
             <folding />
           </first_editor>
           <second_editor />
