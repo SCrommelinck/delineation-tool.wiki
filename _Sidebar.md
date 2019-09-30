@@ -1,13 +1,13 @@
 <ul>
-<a href="https://github.com/its4land/delineation-tool/wiki">Home</a>
-<ul>
-      <a href="https://github.com/its4land/delineation-tool/wiki/1)-Image-Segmentation"><li>Image Segmentation</li></a>
-      <a href="https://github.com/its4land/delineation-tool/wiki/2)-Boundary-Classification"><li>Boundary Classification</li></a>
-      <ul>
-      <a href="https://github.com/its4land/delineation-tool/wiki/2a)-Random-Forest-Classification"><li>RF Classification</li></a>
-      <a href="https://github.com/its4land/delineation-tool/wiki/2b)-Convolutional-Neural-Network-Classification"><li>CNN Classification</li></a>
-     </ul>
-      <a href="https://github.com/its4land/delineation-tool/wiki/3)-Interactive-Delineation"><li>Interactive Delineation</li></a>
-</ul>
-   <a href="https://github.com/its4land/delineation-tool/wiki/References">References</a>
+  <li><a href="https://github.com/its4land/delineation-tool/wiki">Home</a></li>
+  <ul>
+    <li><a href="https://github.com/its4land/delineation-tool/wiki/1)-Image-Segmentation">Image Segmentation</a></li>
+    <li><a href="https://github.com/its4land/delineation-tool/wiki/2)-Boundary-Classification">Boundary Classification</a></li>
+    <ul>
+      <li><a href="https://github.com/its4land/delineation-tool/wiki/2a)-Random-Forest-Classification">RF Classification</a></li>
+      <li><a href="https://github.com/its4land/delineation-tool/wiki/2b)-Convolutional-Neural-Network-Classification">CNN Classification</a></li>
+    </ul>
+    <li><a href="https://github.com/its4land/delineation-tool/wiki/3)-Interactive-Delineation">Interactive Delineation</a></li>
+  </ul>
+  <li><a href="https://github.com/its4land/delineation-tool/wiki/References">References</a></li>
 </ul>
