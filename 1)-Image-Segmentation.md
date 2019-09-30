@@ -44,7 +44,7 @@ After applying MGC image segmentation, we convert the MCG raster to vector lines
 ## <a name="Install-MCG"></a>1. Install Matlab & MCG image segmentation
 * Install [Matlab](https://mathworks.com/products/matlab.html) 
     *  Instructions on how to install the software are provided on the [Matlab website](https://mathworks.com/help/install/ug/install-mathworks-software.html)
-* Download our [modified MCG version](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/1_image_segmentation/MCG) from GitHub to your Linux computer and save in a `MCG` folder
+* Download our [modified MCG version](https://github.com/its4land/delineation-tool/tree/master/v3.0/1_image_segmentation/MCG) from GitHub to your Linux computer and save in a `MCG` folder
 
     <p> <img src="https://user-images.githubusercontent.com/28596024/60793718-8ca7f900-a168-11e9-942f-4f71b6c5115f.png"   title="Downloaded MCG files" width="500">
             
@@ -126,7 +126,7 @@ The result of `mcg.m` are binary rasters, in which the value **1** is assigned t
 To reduce the number of irrelevant lines produced through over-segmentation, lines can be simplified through filtering: lines around areas smaller than 30 m<sup>2</sup> are merged to the neighboring segments, which reduces the line count by roughly 80%. According to our visual inspections, this post-processing removes artefacts in the segmentation results and keeps outlines of large objects being more relevant for cadastral mapping.
 
 **Simplify segment lines**
-* Download the [ArcGIS toolbox from Github](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/3_interactive_delineation/ArcGIS) that contains our tool `SimplifySegmentation`
+* Download the [ArcGIS toolbox from Github](https://github.com/its4land/delineation-tool/tree/master/v3.0/3_interactive_delineation/ArcGIS) that contains our tool `SimplifySegmentation`
     * `SimplifySegmentation` is a tool created with the `Model Builder` that combines different ArcGIS toolbox functionalities:
         <p> <img src="https://user-images.githubusercontent.com/28596024/61037770-fbd15780-a3cb-11e9-89a6-03b00226bde5.png" title="SimplifySegmentation ArcGIS" width="700"> 
 * Add the downloaded toolbox in ArcGIS
@@ -179,7 +179,7 @@ subprocess.call(merge_command)</pre>
                    "output": centerlines})</pre>
 
 **Simplify segment lines**
-* We created the same `SimplifySegmentation` tool with the `Processing Modeler` in QGIS that we created before in ArcGIS. Download the QGIS toolbox from [Github](https://github.com/SCrommelinck/Delineation-Tool/tree/master/v3.0/3_interactive_delineation/QGIS). However, we observed that it runs less stable for larger data sets.
+* We created the same `SimplifySegmentation` tool with the `Processing Modeler` in QGIS that we created before in ArcGIS. Download the QGIS toolbox from [Github](https://github.com/its4land/delineation-tool/tree/master/v3.0/3_interactive_delineation/QGIS). However, we observed that it runs less stable for larger data sets.
         <p> <img src="https://user-images.githubusercontent.com/28596024/61209358-d1e4a180-a6f9-11e9-97f4-a40d88990f5b.png" title="SimplifySegmentation QGIS" width="500">
 ***
 ***
