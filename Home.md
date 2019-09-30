@@ -1,6 +1,3 @@
-
-
-
 Welcome to the Delineation-Tool wiki!
 
 This wiki provides guidance on how to use each of the steps in the delineation tool.
@@ -13,7 +10,7 @@ The test data used for this wiki is provided <a href="https://github.com/its4lan
     <li><a href="https://github.com/its4land/delineation-tool/wiki/2)-Boundary-Classification">Boundary Classification</a></li>
     <ul>
       <li><a href="https://github.com/its4land/delineation-tool/wiki/2a)-Random-Forest-Classification">RF Classification</a></li>
-      <li><a href="https://github.com/its4land/delineation-tool/wiki/2b)-Convolutional-Neural-Network-Classification">CNN Classification</li></li></a>
+      <li><a href="https://github.com/its4land/delineation-tool/wiki/2b)-Convolutional-Neural-Network-Classification">CNN Classification</a></li>
     </ul>
     <li><a href="https://github.com/its4land/delineation-tool/wiki/3)-Interactive-Delineation">Interactive Delineation</a></li>
   </ul>
