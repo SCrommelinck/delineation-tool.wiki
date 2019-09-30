@@ -57,7 +57,7 @@ Create _boundary_ and _no boundary_ tiles for training data.
         <img src="https://user-images.githubusercontent.com/28596024/64772879-a7746080-d551-11e9-887f-cf55dcd35645.png" width="300">
     
 * Create raster tiles around each MCG point and save to  _boundary_ and _no boundary_ folders
-    * run [`generateTrainingdata.py`](https://github.com/SCrommelinck/Delineation-Tool/blob/master/v3.0/2_boundary_classification/Convolutional%20Neural%20Network%20Classification/generateTrainingdata.py)
+    * run [`generateTrainingdata.py`](https://github.com/its4land/delineation-tool/blob/master/v3.0/2_boundary_classification/Convolutional%20Neural%20Network%20Classification/generateTrainingdata.py)
 
 ***
 ***
@@ -71,7 +71,7 @@ To create a classifier model based on training data and apply it to testing data
 * 5-band image tiles **raster** (`.tif`) for testing with prediction
 
 ### Steps:
-* run [`CNN.py`](https://github.com/SCrommelinck/Delineation-Tool/blob/master/v3.0/2_boundary_classification/Convolutional%20Neural%20Network%20Classification/CNN.py)
+* run [`CNN.py`](https://github.com/its4land/delineation-tool/blob/master/v3.0/2_boundary_classification/Convolutional%20Neural%20Network%20Classification/CNN.py)
 
 ***
 ***
@@ -88,7 +88,7 @@ To merge boundary likelihood prediction for all tiles per MCG line.
 * image segmentation **lines** with predicted _boundary_ label (`.shp`) 
 
 ### Steps:
-* run [`CNN2Lines.py`](https://github.com/SCrommelinck/Delineation-Tool/blob/master/v3.0/2_boundary_classification/Convolutional%20Neural%20Network%20Classification/CNN2Lines.py)
+* run [`CNN2Lines.py`](https://github.com/its4land/delineation-tool/blob/master/v3.0/2_boundary_classification/Convolutional%20Neural%20Network%20Classification/CNN2Lines.py)
 ***
 ***
 ### General notes:
