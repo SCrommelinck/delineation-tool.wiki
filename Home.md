@@ -16,4 +16,3 @@ The test data used for this wiki is provided <a href="https://github.com/its4lan
   </ul>
   <li><a href="https://github.com/its4land/delineation-tool/wiki/References">References</a></li>
 </ul>
->>>>>>> upstream/master
