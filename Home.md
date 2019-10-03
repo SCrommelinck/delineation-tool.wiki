@@ -6,7 +6,7 @@ The test data used for this wiki is provided <a href="https://github.com/its4lan
 <ul>
   <li><a href="https://github.com/its4land/delineation-tool/wiki">Home</a></li>
   <ul>
-    <li><a href="./delineation-tool/wiki/1)-Image-Segmentation">Image Segmentation</a></li>
+    <li><a href="./1)-Image-Segmentation">Image Segmentation</a></li>
     <li><a href="https://github.com/its4land/delineation-tool/wiki/2)-Boundary-Classification">Boundary Classification</a></li>
     <ul>
       <li><a href="https://github.com/its4land/delineation-tool/wiki/2a)-Random-Forest-Classification">RF Classification</a></li>
